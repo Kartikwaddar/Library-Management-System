@@ -1,15 +1,10 @@
 # Library Management System
 
-A beginner-level Java project demonstrating Git version control.
+## Project Information
+This project manages college library operations.
 
-## Modules
-- Book Management
-- Issue Management
-- Return Management
+## Issue Management
+The library allows users to issue books to students.
 
-## Git Concepts
-- Branching
-- Merging
-- Merge Conflict Resolution
-- Git Log
-- Git Blame
+## Project Status
+Developed using Java.
